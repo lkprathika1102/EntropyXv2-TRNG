@@ -3,6 +3,8 @@ title: "EntropyX"
 author: "L K Prathika"
 description: "A hardware security and entropy generation project built on NXP MCUXpresso and ARM Cortex-M33"
 created_at: "2026-09-06"
+total_time_spent: "64.3 hours"
+---
 
 
 ----------
@@ -26,9 +28,9 @@ also sorry if my journals are a bit crappy, I first forgot to save it while buil
 --------------------------------------
 
 
-# Sept 6: Initialised project and encountered debugger issues
+# Sept 6: Initialised project and encountered debugger issues (Part 1)
 
-Initialised and started the project and started with the blink test template, but however faced several issues, with it especially with link sever and and the gdb connection,LinkServer GDB server timed out during launch (Error 103: Remote connection closed) Spent several hours trying to find out what is the issue and I even purchased another MCUXN236 board, cuz I belived the board was fried or smth
+Initialised and started the project and started with the blink test template, but however faced several issues, with it especially with link sever and and the gdb connection,LinkServer GDB server timed out during launch (Error 103: Remote connection closed) Spent several hours trying to find out what is the issue
 
 <br><br><br><br><br>
 
@@ -36,6 +38,24 @@ Initialised and started the project and started with the blink test template, bu
 
 <br><br><br><br><br>
 
+**Time spent: 3.0 hours**
+**Total time spent: 3.0 hours**
+
+
+--------------------------
+
+
+# Sept 6: Initialised project and encountered debugger issues (Part 2)
+
+and I even purchased another MCUXN236 board, cuz I belived the board was fried or smth, continued debugging the board, with so many different ways
+
+<br><br><br><br><br>
+
+<img width="523" height="275" alt="Screen Shot 2026-09-29 at 18 59 54 PM" src="https://github.com/user-attachments/assets/470f316b-00cc-4339-949b-3978a543e391" />
+
+<br><br><br><br><br>
+
+**Time spent: 2.5 hours**
 **Total time spent: 5.5 hours**
 
 
@@ -54,7 +74,8 @@ recieved the new board today, and did the unboxing, and as i nervously ran the b
 
 <br><br><br><br><br>
 
-**Total time spent: 3.5 hours**
+**Time spent: 3.5 hours**
+**Total time spent: 9.0 hours**
 
 
 
@@ -62,20 +83,42 @@ recieved the new board today, and did the unboxing, and as i nervously ran the b
 ---------------------------------
 
 
-# Sept 9: Migrated build environment to Windows PC
+# Sept 9: Migrated build environment to Windows PC (Part 1)
 
-Got my dongle off amazon today, but still f***ing faced the same issues, on mac, spent some more pointless hours trying to find out the issue, and was almost in the verge of giving up, and then thhought of trying it out on windows, so I got my brothers really old dell Celeron dual core pc, which ran horrifyingly slow, ( the boot itself took 5 mins) and after installed all the heavy applications which almost crashed my system and took forever just to install,I got back to my work and created my project and after days of trying finally got my bard to work
+Got my dongle off amazon today, but still f***ing faced the same issues, on mac, spent some more pointless hours trying to find out the issue, and was almost in the verge of giving up, and then thhought of trying it out on windows, so I got my brothers really old dell Celeron dual core pc, which ran horrifyingly slow, ( the boot itself took 5 mins)
+
+<br><br><br><br><br>
+
+<img width="1600" height="896" alt="WhatsApp Image 2026-09-17 at 9 43 17 PM" src="https://github.com/user-attachments/assets/a137cc58-178a-44b6-9d8d-827070803045" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.5 hours**
+**Total time spent: 12.5 hours**
+
+
+---------------------------------
+
+
+# Sept 9: Migrated build environment to Windows PC (Part 2)
+
+and after installed all the heavy applications which almost crashed my system and took forever just to install,I got back to my work and created my project and after days of trying finally got my bard to work
 
 the reason i specifically wanted this exact board and not some off the shelf esp32 is because of the fact that it has inbuilt trustzone with its arm cortex m33 dual code chip, with onboard sha256 encryption, which was the whole point of my project.
 
 But however super happy that i finally got it to work as i ditched my mac
 
+<br><br><br><br><br>
+
+<img width="1600" height="896" alt="WhatsApp Image 2026-09-17 at 9 43 17 PM" src="https://github.com/user-attachments/assets/a137cc58-178a-44b6-9d8d-827070803045" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.0 hours**
+**Total time spent: 15.5 hours**
 
 
-
------------------------------------
-
-**Total time spent: 6.5 hours**
+------------------------
 
 # Sept 10: Created initial architecture and configured toolchain
 
@@ -87,7 +130,8 @@ Created the initial project using the NXP MCUXpresso IDE, created the files main
 
 <br><br><br><br><br>
 
-**Total time spent: 3.5 hours**
+**Time spent: 3.5 hours**
+**Total time spent: 19.0 hours**
 
 
 
@@ -107,7 +151,8 @@ Used the led_blinky template to generate the project, which actively disables th
 
 <br><br><br><br><br>
 
-**Total time spent: 2.5 hours**
+**Time spent: 2.5 hours**
+**Total time spent: 21.5 hours**
 
 
 
@@ -124,7 +169,8 @@ Completed all the pin outs and the connections after though research with the bo
 
 <br><br><br><br><br>
 
-**Total time spent: 1.5 hours**
+**Time spent: 1.5 hours**
+**Total time spent: 23.0 hours**
 
 
 
@@ -143,17 +189,18 @@ also I spent time reading the nist documentations and the guidelines on it how w
 
 <br><br><br><br><br>
 
-**Total time spent: 3.2 hours**
+**Time spent: 3.2 hours**
+**Total time spent: 26.2 hours**
 
 
 
 
 ------------------------------------
 
-# Sept 12: Configured cryptographic engine and purged dependencies
+# Sept 12: Configured cryptographic engine and purged dependencies (Part 1)
 
 Done with the cryptography engine, the bare minimum
-Enabling the Cryptography engine automatically triggered the NXP Kconfig system to inject a full FreeRTOS operating system and an AWS-IoT networking stack, crashing the build (portmacro.h missing so removed the unnessary dependencies and modified the hidden prj.conf file to forcefully disable middleware.freertos-kernel=n and iot_reference.logging=n afte which it worked fine, so part of my project turned out to work, but the builds and debug took a painfull lot of time and at times upto half an hour ,just to build the necessary project,
+Enabling the Cryptography engine automatically triggered the NXP Kconfig system to inject a full FreeRTOS operating system and an AWS-IoT networking stack, crashing the build (portmacro.h missing
 
 <br><br><br><br><br>
 
@@ -161,7 +208,26 @@ Enabling the Cryptography engine automatically triggered the NXP Kconfig system 
 
 <br><br><br><br><br>
 
-**Total time spent: 4.6 hours**
+**Time spent: 2.3 hours**
+**Total time spent: 28.5 hours**
+
+
+
+----------------------------------
+
+
+# Sept 12: Configured cryptographic engine and purged dependencies (Part 2)
+
+so removed the unnessary dependencies and modified the hidden prj.conf file to forcefully disable middleware.freertos-kernel=n and iot_reference.logging=n afte which it worked fine, so part of my project turned out to work, but the builds and debug took a painfull lot of time and at times upto half an hour ,just to build the necessary project,
+
+<br><br><br><br><br>
+
+<img width="429" height="139" alt="Screen Shot 2026-10-03 at 19 28 07 PM" src="https://github.com/user-attachments/assets/244536ca-fbac-4715-a4ab-0cb8c8b3b51e" />
+
+<br><br><br><br><br>
+
+**Time spent: 2.3 hours**
+**Total time spent: 30.8 hours**
 
 
 
@@ -178,11 +244,33 @@ so now i had another issue The NIST algorithms require advanced math (log2f, sqr
 
 <br><br><br><br><br>
 
-**Total time spent: 2.3 hours**
+**Time spent: 2.3 hours**
+**Total time spent: 33.1 hours**
 
-# Sept 13: Implemented I2C Radar Scanner and relocated bus pins
+
+----------------------------------
+
+
+# Sept 13: Implemented I2C Radar Scanner and relocated bus pins (Part 1)
 
 Wrote an I2C Radar Scanner from  total scratch( with no help) to ping every address from 0x01 to 0x7F to map the hardware network.but however radar scanner found absolutely nothing on pins P1_16/P1_17 (Arduino headers). whose reason which i later got to know because those pins lacked physical pull-up resistors hence the time was slow.
+
+<br><br><br><br><br>
+
+<img width="622" height="456" alt="Screen Shot 2026-10-03 at 19 34 06 PM" src="https://github.com/user-attachments/assets/0a8e6961-790c-48cb-a99e-80d7b7f89080" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.0 hours**
+**Total time spent: 36.1 hours**
+
+
+
+---------------------------------
+
+
+# Sept 13: Implemented I2C Radar Scanner and relocated bus pins (Part 2)
+
 so after some research and reading the datasheets i migrated the entire physical bus to Flexcomm 2 (P4_0 / P4_1) on the MikroBUS header, which possesses factory-soldered 2.2 kΩ pull-up resistors.
 
 <br><br><br><br><br>
@@ -191,33 +279,64 @@ so after some research and reading the datasheets i migrated the entire physical
 
 <br><br><br><br><br>
 
-**Total time spent: 5.5 hours**
+**Time spent: 2.5 hours**
+**Total time spent: 38.6 hours**
 
 
 
 ---------------------------------
 
 
-# Sept 14: Resolved magnetometer I2C bypass and QMC6308 address mapping
+# Sept 14: Resolved magnetometer I2C bypass and QMC6308 address mapping (Part 1)
 
 now, another hurdle MPU6050 responded at 0x68, but the Magnetometer was not responding, i tried a couple of different approches but i had no idea what to do , and later with my brothers advice since the magnetometer is wired behind the MPU6050.i sent a command to 0x37 = 0x02 on the MPU6050 to enable "I2C Bypass Mode", opening the gate to the compass.
-but once this was fixed, i discovered that my standard GY-87 code failed to read the compass. which i later figured out was because of my QMC6308 chip (Address 0x2C) instead of the standard HMC5883L (Address 0x1E). , but once these bugs were finally solved I had to had to do the actual math, and to remove the deterministic biases as explained in the readme.md
 
-so this is my next objective , i habe to extract the quantum noise, remove deterministic physical biases, and mathematically prove the randomness using US Government standards.(NIST) gotten started, super excited for it
+<br><br><br><br><br>
+
+<img width="622" height="456" alt="Screen Shot 2026-10-03 at 19 34 06 PM" src="https://github.com/user-attachments/assets/0a8e6961-790c-48cb-a99e-80d7b7f89080" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.2 hours**
+**Total time spent: 41.8 hours**
 
 
 
 -----------------------------------------
 
 
-**Total time spent: 6.2 hours**
+# Sept 14: Resolved magnetometer I2C bypass and QMC6308 address mapping (Part 2)
+
+but once this was fixed, i discovered that my standard GY-87 code failed to read the compass. which i later figured out was because of my QMC6308 chip (Address 0x2C) instead of the standard HMC5883L (Address 0x1E). , but once these bugs were finally solved I had to had to do the actual math, and to remove the deterministic biases as explained in the readme.md
+
+so this is my next objective , i habe to extract the quantum noise, remove deterministic physical biases, and mathematically prove the randomness using US Government standards.(NIST) gotten started, super excited for it
+
+<br><br><br><br><br>
+
+<img width="622" height="456" alt="Screen Shot 2026-10-03 at 19 34 06 PM" src="https://github.com/user-attachments/assets/0a8e6961-790c-48cb-a99e-80d7b7f89080" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.0 hours**
+**Total time spent: 44.8 hours**
+
+
+-----------------------------------------
+
 
 # Sept 16: Programmed Min-Entropy equation and engineered gravity filter
 
 Solved the inability to print floating-point numbers (a limitation of the newlib-nano compiler flag) by splitting floats into integers: %d.%03d.Programmed the NIST SP 800-90B Smooth Min-Entropy equation, but however soon after that 1G gravity vector created a massive static bias on the Z-axis of the accelerometer. The NIST tests failed instantly.
 so in order to remove all the static gravity Engineered a First-Order Backward Difference Filter (ΔS(t)=S(t)−S(t−1). By subtracting the previous reading from the current reading to make it free from biases
 
-**Total time spent: 3 hours**
+<br><br><br><br><br>
+
+<img width="241" height="441" alt="Screen Shot 2026-10-03 at 19 34 44 PM" src="https://github.com/user-attachments/assets/5b00f49f-56dc-46c0-b9be-22859ae65fe0" />
+
+<br><br><br><br><br>
+
+**Time spent: 3.0 hours**
+**Total time spent: 47.8 hours**
 
 
 ------------------------------------------
@@ -229,9 +348,14 @@ so in order to remove all the static gravity Engineered a First-Order Backward D
 Implemented a 256×1024 binary Toeplitz matrix universal hash extractor in entropy_math.c. matrix generation via a 32-bit primitive Galois LFSR polynomial with seed 0xA5C39541.
 Linked on-chip hardware-accelerated SHA-256 compression to condition extracted bits into a final 256-bit symmetric key.
 
+<br><br><br><br><br>
 
+<img width="241" height="441" alt="Screen Shot 2026-10-03 at 19 34 44 PM" src="https://github.com/user-attachments/assets/5b00f49f-56dc-46c0-b9be-22859ae65fe0" />
 
-**Total time spent: 3.5 hours**
+<br><br><br><br><br>
+
+**Time spent: 3.5 hours**
+**Total time spent: 51.3 hours**
 
 
 
@@ -251,16 +375,34 @@ Enabled the Cortex-M33 Data Watchpoint and Trace (DWT) cycle counter in CoreDebu
 
 <br><br><br><br><br>
 
-**Total time spent: 2.5 hours**
+**Time spent: 2.5 hours**
+**Total time spent: 53.8 hours**
 
 
 ----------------------------------
 
 
 
-# Sept 19: Finalized hardware-software boundary and cryptographic verification
+# Sept 19: Finalized hardware-software boundary and cryptographic verification (Part 1)
 
 The most time-consuming and challenging aspect of this project was not writing the cryptography algorithms, but crossing the Hardware Software Boundary fixing the I2C electrical signaling, navigating NXP's complex Kconfig build system, and managing linker dependencies on a small device.
+
+<br><br><br><br><br>
+
+<img width="1600" height="900" alt="Unknown" src="https://github.com/user-attachments/assets/536e7159-8ee8-4c85-b8bf-3de4423e72b0" />
+
+<br><br><br><br><br>
+
+**Time spent: 2.5 hours**
+**Total time spent: 56.3 hours**
+
+
+
+-------------------------------
+
+
+# Sept 19: Finalized hardware-software boundary and cryptographic verification (Part 2)
+
 completed the major part of the project today and the cryptographic code works fine for now, i have ensure that the key is only output , when it meets all the strict criterion nd the nist standards, else it shall not work and will not provide the keys.
 
 <br><br><br><br><br>
@@ -269,7 +411,8 @@ completed the major part of the project today and the cryptographic code works f
 
 <br><br><br><br><br>
 
-**Total time spent: 5 hours**
+**Time spent: 2.5 hours**
+**Total time spent: 58.8 hours**
 
 
 
@@ -288,7 +431,8 @@ Wrote a complete HTML Web Serial application from scratch to connect directly to
 
 so this is how my project was made with over 60 hours of gruelling effort
 
-**Total time spent: 2 hours**
+**Time spent: 2.0 hours**
+**Total time spent: 60.8 hours**
 
 
 
@@ -309,7 +453,9 @@ so this is how my project was made with over 60 hours of gruelling effort
 
 For recording the video demonstrations, completing the readme.md, the ppt, the guides, the journal.md
 https://drive.google.com/file/d/1pVwUifi--L539-WKeUtXxB8Pm3j9NlTL/view?usp=share_link
-**Total time spent: 3.5 hours**
+
+**Time spent: 3.5 hours**
+**Total time spent: 64.3 hours**
 
 
 -----------------------------
