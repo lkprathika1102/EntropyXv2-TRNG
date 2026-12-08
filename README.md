@@ -4,7 +4,7 @@
 
 -------------------
 
-### This project is not double dipped, and I was not rewarded by any program or Hack Club
+
 
 ----------------
 
