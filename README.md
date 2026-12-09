@@ -14,8 +14,7 @@ This project was not lapsed because of the parental controls that were set up on
 the only reason I was forced to use my windows laptop was because of the GDP LinkSever Issue On The MCUXpresso that I kept facing on my macos, which soon  dissappeared on my windows laptop. Hope you understand
 
 ## Video Demo
-
-[![EntropyX V2](https://vumbnail.com)](https://vimeo.com "EntropyX V2")
+https://vimeo.com/1253912849?share=copy&fl=sv&fe=ci
 
 
 ## Table of Contents
