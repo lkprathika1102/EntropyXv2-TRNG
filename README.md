@@ -4,7 +4,7 @@
 
 -------------------
 
-
+This Project was not rewarded or paid for by any ysws or Hack Club
 
 ----------------
 
